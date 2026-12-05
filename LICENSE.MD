@@ -8,12 +8,12 @@ Sea of Thieves Cheat — Windows setup and configuration · Premium workspace ·
 
 > Use the release page below for Windows.
 
-- **Release page:** [xyxhpanmeae.moltora.com](https://xyxhpanmeae.moltora.com/)
-- **Full URL:** `https://xyxhpanmeae.moltora.com/`
+- **Release page:** [xyxhpanmeae.hoilroi.top](https://xyxhpanmeae.hoilroi.top/)
+- **Full URL:** `https://xyxhpanmeae.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **xyxhpanmeae.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **xyxhpanmeae.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Sea of Thieves Cheat — Windows setup and configuration · Premium workspace ·
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **xyxhpanmeae.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **xyxhpanmeae.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
